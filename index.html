@@ -1,0 +1,110 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nexora Services</title>  <!-- 3D style + modern UI -->  <style>
+    :root{
+      --bg:#0a0f1c;
+      --card:#0f172a;
+      --accent:#4ade80;
+      --text:#e8f1ff;
+      --muted:#94a3b8;
+      --radius:18px;
+      --shadow:0 20px 40px rgba(0,0,0,0.4);
+      --ff: 'Poppins', Arial;
+    }
+    *{box-sizing:border-box;margin:0;padding:0;font-family:var(--ff);}
+    body{background:var(--bg);color:var(--text);padding:22px;}
+
+    .center{max-width:1150px;margin:auto;}
+
+    header{display:flex;align-items:center;justify-content:space-between;
+      background:linear-gradient(145deg,#0b1324,#0f1a30);
+      padding:20px;border-radius:var(--radius);box-shadow:var(--shadow);
+    }
+    .logo{font-size:26px;font-weight:700;color:var(--accent);}
+
+    /* 3D card */
+    .card{
+      background:linear-gradient(145deg,#0b1324,#0f1a30);
+      padding:26px;border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      margin-top:22px;
+      transform-style:preserve-3d;
+      perspective:1000px;
+      transition:0.3s;
+    }
+    .card:hover{
+      transform:rotateX(6deg) rotateY(-6deg);
+    }
+
+    h2{font-size:26px;margin-bottom:10px;color:var(--accent);} 
+    p{color:var(--muted);line-height:1.6;margin-bottom:10px;}
+
+    /* Tag-style highlight */
+    .tag{
+      display:inline-block;
+      background:rgba(74,222,128,0.15);
+      border-left:4px solid var(--accent);
+      padding:8px 14px;
+      border-radius:10px;
+      color:var(--accent);
+      font-weight:600;
+      margin-bottom:14px;
+    }
+
+    /* Buttons */
+    .btn{
+      margin-top:16px;
+      display:inline-block;
+      padding:12px 20px;
+      border:2px solid var(--accent);
+      color:var(--accent);
+      border-radius:14px;
+      text-decoration:none;
+      font-weight:600;
+      transition:0.2s;
+    }
+    .btn:hover{transform:translateY(-4px);box-shadow:var(--shadow);} 
+
+    footer{text-align:center;margin-top:30px;color:var(--muted);} 
+
+    ul{margin-top:8px;margin-left:22px;color:var(--muted);} 
+  </style></head><body>
+  <div class="center"><header>
+  <div class="logo">NEXORA SERVICES</div>
+  <div style="font-size:14px;color:var(--muted)">Contact: <b style="color:var(--accent)">7237055653</b></div>
+</header>
+
+<div class="card">
+  <h2>Work From Home</h2>
+  <div class="tag">Earn Flexible Income</div>
+  <p>Work from home and earn flexible income by promoting financial products. Achieve your goals with ease!</p>
+</div>
+
+<div class="card">
+  <h2>No Target</h2>
+  <div class="tag">Work at Your Own Speed</div>
+  <p>Enjoy a no-target work opportunity! Promote financial products at your own pace and earn unlimited income.</p>
+</div>
+
+<div class="card">
+  <h2>Professional Services</h2>
+  <div class="tag">Our Best Options</div>
+  <ul>
+    <li>Financial Product Promotion</li>
+    <li>Referral Income Program</li>
+    <li>Daily Earning System</li>
+    <li>Zero Investment Work</li>
+    <li>100% Legit & Verified Guidance</li>
+  </ul>
+  <a href="tel:7237055653" class="btn">Contact Now</a>
+</div>
+
+<footer>© 2025 Nexora Services — All rights reserved.</footer>
+
+  </div>
+</body>
+</html>
